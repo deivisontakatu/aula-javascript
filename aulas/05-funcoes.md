@@ -45,6 +45,10 @@ const somar = (a, b) => {
 };
 ```
 
+## 💻 Exemplo prático
+
+Veja o código executável em [05-funcoes.js](../exemplos/05-funcoes.js).
+
 ## 🧪 Exercício
 
 Crie funções para somar, subtrair, multiplicar e dividir.
@@ -52,3 +56,7 @@ Crie funções para somar, subtrair, multiplicar e dividir.
 ## 🎯 Desafio
 
 Crie uma função que receba três notas e retorne a média.
+
+---
+
+[⬅️ Aula anterior: Repetições](04-repeticoes.md) | [Início](../README.md) | [Próxima aula: Arrays ➡️](06-arrays.md)

@@ -63,10 +63,18 @@ switch (dia) {
 const resultado = nota >= 7 ? "Aprovado" : "Reprovado";
 ```
 
+## 💻 Exemplo prático
+
+Veja o código executável em [03-condicionais.js](../exemplos/03-condicionais.js).
+
 ## 🧪 Exercício
 
-Crie um programa que receba uma nota e informe a situação do aluno.
+Crie um programa que receba uma nota e informe a situação do estudante.
 
 ## 🎯 Desafio
 
 Crie uma classificação com pelo menos três faixas de resultado.
+
+---
+
+[⬅️ Aula anterior: Operadores](02-operadores.md) | [Início](../README.md) | [Próxima aula: Repetições ➡️](04-repeticoes.md)

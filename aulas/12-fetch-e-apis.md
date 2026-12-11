@@ -50,6 +50,12 @@ async function carregarDados() {
 }
 ```
 
+> 💡 Os endereços `https://api.exemplo.com/...` abaixo são ilustrativos. Para testar com uma API pública real, veja o exemplo prático.
+
+## 💻 Exemplo prático
+
+Veja o código executável em [12-fetch-api.js](../exemplos/12-fetch-api.js) (utilizando a API pública de testes [JSONPlaceholder](https://jsonplaceholder.typicode.com/)).
+
 ## 🧪 Exercício
 
 Consuma uma API pública e exiba os dados no console.
@@ -57,3 +63,7 @@ Consuma uma API pública e exiba os dados no console.
 ## 🎯 Desafio
 
 Consuma uma API e apresente os resultados em cards no HTML.
+
+---
+
+[⬅️ Aula anterior: LocalStorage](11-localstorage.md) | [Início](../README.md)

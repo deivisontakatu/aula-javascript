@@ -43,10 +43,18 @@ const aprovados = notas.filter(nota => nota >= 7);
 console.log(aprovados);
 ```
 
+## 💻 Exemplo prático
+
+Veja o código executável em [06-arrays.js](../exemplos/06-arrays.js).
+
 ## 🧪 Exercício
 
-Crie um array com cinco alunos e percorra todos os nomes.
+Crie um array com cinco estudantes e percorra todos os nomes.
 
 ## 🎯 Desafio
 
 Crie um array de notas e gere um novo array contendo apenas as notas maiores ou iguais a 7.
+
+---
+
+[⬅️ Aula anterior: Funções](05-funcoes.md) | [Início](../README.md) | [Próxima aula: Objetos ➡️](07-objetos.md)

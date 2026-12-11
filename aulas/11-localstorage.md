@@ -45,10 +45,18 @@ const alunoSalvo = JSON.parse(
 );
 ```
 
+## 💻 Exemplo prático
+
+Veja o código executável em [11-localstorage.js](../exemplos/11-localstorage.js).
+
 ## 🧪 Exercício
 
-Salve o nome de um usuário no LocalStorage e exiba-o ao recarregar a página.
+Salve o nome de um usuário no `localStorage` e exiba-o ao recarregar a página.
 
 ## 🎯 Desafio
 
 Crie uma lista de tarefas persistente.
+
+---
+
+[⬅️ Aula anterior: Formulários](10-formularios.md) | [Início](../README.md) | [Próxima aula: Fetch e APIs ➡️](12-fetch-e-apis.md)

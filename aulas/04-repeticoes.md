@@ -62,6 +62,10 @@ for (let i = 1; i <= 10; i++) {
 }
 ```
 
+## 💻 Exemplo prático
+
+Veja o código executável em [04-repeticoes.js](../exemplos/04-repeticoes.js).
+
 ## 🧪 Exercício
 
 Exiba os números de 1 a 20 e identifique os números pares.
@@ -69,3 +73,7 @@ Exiba os números de 1 a 20 e identifique os números pares.
 ## 🎯 Desafio
 
 Calcule a soma dos números de 1 a 100.
+
+---
+
+[⬅️ Aula anterior: Condicionais](03-condicionais.md) | [Início](../README.md) | [Próxima aula: Funções ➡️](05-funcoes.md)

@@ -43,6 +43,10 @@ item.textContent = "Novo item";
 document.querySelector("#lista").append(item);
 ```
 
+## 💻 Exemplo prático
+
+Veja o código executável em [08-dom.js](../exemplos/08-dom.js) e a página de laboratório em [exemplos/index.html](../exemplos/index.html).
+
 ## 🧪 Exercício
 
 Altere o texto de um título e adicione um novo item em uma lista.
@@ -50,3 +54,7 @@ Altere o texto de um título e adicione um novo item em uma lista.
 ## 🎯 Desafio
 
 Crie dinamicamente três elementos HTML utilizando JavaScript.
+
+---
+
+[⬅️ Aula anterior: Objetos](07-objetos.md) | [Início](../README.md) | [Próxima aula: Eventos ➡️](09-eventos.md)

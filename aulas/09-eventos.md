@@ -35,6 +35,10 @@ campo.addEventListener("input", () => {
 });
 ```
 
+## 💻 Exemplo prático
+
+Veja o código executável em [09-eventos.js](../exemplos/09-eventos.js) e a página de laboratório em [exemplos/index.html](../exemplos/index.html).
+
 ## 🧪 Exercício
 
 Crie um botão que altere uma mensagem na tela.
@@ -42,3 +46,7 @@ Crie um botão que altere uma mensagem na tela.
 ## 🎯 Desafio
 
 Crie um botão que alterne uma classe CSS utilizando `classList.toggle()`.
+
+---
+
+[⬅️ Aula anterior: DOM](08-dom.md) | [Início](../README.md) | [Próxima aula: Formulários ➡️](10-formularios.md)

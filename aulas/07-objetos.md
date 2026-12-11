@@ -17,24 +17,24 @@ Representar entidades utilizando propriedades e métodos.
 ## Exemplo
 
 ```javascript
-const aluno = {
+const estudante = {
     nome: "Carlos",
     idade: 20,
-    curso: "ADS"
+    area: "Desenvolvimento de Software"
 };
 ```
 
 ## Acesso
 
 ```javascript
-console.log(aluno.nome);
-console.log(aluno.curso);
+console.log(estudante.nome);
+console.log(estudante.area);
 ```
 
 ## Métodos
 
 ```javascript
-const aluno = {
+const estudante = {
     nome: "Carlos",
 
     apresentar() {
@@ -43,6 +43,10 @@ const aluno = {
 };
 ```
 
+## 💻 Exemplo prático
+
+Veja o código executável em [07-objetos.js](../exemplos/07-objetos.js).
+
 ## 🧪 Exercício
 
 Crie um objeto representando um produto com nome, preço e quantidade.
@@ -50,3 +54,7 @@ Crie um objeto representando um produto com nome, preço e quantidade.
 ## 🎯 Desafio
 
 Adicione um método que calcule o valor total do produto.
+
+---
+
+[⬅️ Aula anterior: Arrays](06-arrays.md) | [Início](../README.md) | [Próxima aula: DOM ➡️](08-dom.md)

@@ -2,7 +2,7 @@ console.log("=== 11 — LocalStorage ===");
 
 const usuario = {
     nome: "Carlos",
-    curso: "ADS"
+    area: "Desenvolvimento de Software"
 };
 
 localStorage.setItem("usuario", JSON.stringify(usuario));
